@@ -111,13 +111,13 @@
 ### :zap: Recent Brainwash Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#320](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/320) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-2. 💪 Opened PR [#320](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/320) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-3. 🗣 Commented on [#314](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/314#issuecomment-6987158467) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-4. 🗣 Commented on [#314](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/314#issuecomment-6987123325) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-5. 🔒 Closed issue [#283](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/283) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-6. 🎉 Merged PR [#312](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/312) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-7. 💪 Opened PR [#312](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/312) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+1. 🎉 Merged PR [#321](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/321) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+2. 💪 Opened PR [#321](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/321) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+3. 🗣 Commented on [#95](https://github.com/WildKernels/kernel_patches/pull/95#issuecomment-7703524484) in [WildKernels/kernel_patches](https://github.com/WildKernels/kernel_patches)
+4. 🗣 Commented on [#313](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/313#issuecomment-7703500956) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+5. ❌ Closed PR [#95](https://github.com/WildKernels/kernel_patches/pull/95) in [WildKernels/kernel_patches](https://github.com/WildKernels/kernel_patches)
+6. ❌ Closed PR [#313](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/313) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+7. 🎉 Merged PR [#320](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/pull/320) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
 <!--END_SECTION:activity-->
 
 ### Hijacking System! <br> Initiating Nuke Sequence on Exit 💣💣💣 <br> exiting... <br/> user@life:~$ :(){ :|:& };:
