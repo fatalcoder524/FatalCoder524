@@ -111,13 +111,13 @@
 ### :zap: Recent Brainwash Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#323](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/323#issuecomment-7890503420) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-2. 🗣 Commented on [#104](https://github.com/WildKernels/Samsung_KernelSU_SUSFS/issues/104#issuecomment-7846208720) in [WildKernels/Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)
-3. 🗣 Commented on [#104](https://github.com/WildKernels/Samsung_KernelSU_SUSFS/issues/104#issuecomment-7844460742) in [WildKernels/Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)
-4. ❗ Opened issue [#235](https://github.com/OnePlusOSS/kernel_manifest/issues/235) in [OnePlusOSS/kernel_manifest](https://github.com/OnePlusOSS/kernel_manifest)
-5. 🗣 Commented on [#6](https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8850/issues/6#issuecomment-7731231845) in [OnePlusOSS/android_kernel_common_oneplus_sm8850](https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8850)
-6. 🔒 Closed issue [#319](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/319) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
-7. 🗣 Commented on [#319](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/319#issuecomment-7730273491) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+1. 🗣 Commented on [#104](https://github.com/WildKernels/Samsung_KernelSU_SUSFS/issues/104#issuecomment-7894877638) in [WildKernels/Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)
+2. 🗣 Commented on [#323](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/323#issuecomment-7890503420) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
+3. 🗣 Commented on [#104](https://github.com/WildKernels/Samsung_KernelSU_SUSFS/issues/104#issuecomment-7846208720) in [WildKernels/Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)
+4. 🗣 Commented on [#104](https://github.com/WildKernels/Samsung_KernelSU_SUSFS/issues/104#issuecomment-7844460742) in [WildKernels/Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)
+5. ❗ Opened issue [#235](https://github.com/OnePlusOSS/kernel_manifest/issues/235) in [OnePlusOSS/kernel_manifest](https://github.com/OnePlusOSS/kernel_manifest)
+6. 🗣 Commented on [#6](https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8850/issues/6#issuecomment-7731231845) in [OnePlusOSS/android_kernel_common_oneplus_sm8850](https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8850)
+7. 🔒 Closed issue [#319](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/issues/319) in [WildKernels/OnePlus_KernelSU_SUSFS](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS)
 <!--END_SECTION:activity-->
 
 ### Hijacking System! <br> Initiating Nuke Sequence on Exit 💣💣💣 <br> exiting... <br/> user@life:~$ :(){ :|:& };:
